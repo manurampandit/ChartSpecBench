@@ -11,5 +11,5 @@ This repo will introduce the initial framework and artifacts for ChartSpecBench,
 - Performance Insight: The IC layer yields a measured +5.35 pp composite lift for GPT-4o on 748 generate-flow cases, primarily by rescuing structurally-incomplete chart types (e.g., pie, geo, point).1
 
 **Release Plan:**
-- The framework, the 500-case curated subset (with DATASHEET), and a submission leaderboard are planned for open-source release by end-of-May 2026
+- The framework, the 500-case curated subset (with DATASHEET), and a submission leaderboard are planned for open-source release by end-of-July 2026. Timeline revised due to review process. 
 - Supplemental materials, including the complete protocol (S6) and forensic reports (S1), will be released alongside the paper.
